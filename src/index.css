@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-nusa-cream text-nusa-ink font-body antialiased;
+    @apply transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-nusa-night text-nusa-mist;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  /* Scrollbar halus & tipis */
+  .scrollbar-soft {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(123, 82, 55, 0.35) transparent;
+  }
+  .scrollbar-soft::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-soft::-webkit-scrollbar-thumb {
+    background-color: rgba(123, 82, 55, 0.3);
+    border-radius: 9999px;
+  }
+  .scrollbar-soft::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}

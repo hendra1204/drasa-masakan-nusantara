@@ -1,0 +1,16 @@
+<svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="d'Rasa">
+  <!-- cincin oranye -->
+  <circle cx="64" cy="62" r="54" stroke="#F5A93C" stroke-width="9" />
+  <!-- garis mangkuk + lengkung tetes (slurp) -->
+  <path
+    d="M30 78 C 46 92, 80 92, 92 80 C 104 68, 104 46, 92 42 C 83 39, 80 51, 88 59"
+    stroke="#F5A93C"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- hidung -->
+  <path d="M55 72 C 60 78, 68 78, 73 72" stroke="#F5A93C" stroke-width="7" stroke-linecap="round" />
+  <!-- senyum -->
+  <path d="M52 100 C 60 106, 68 106, 76 100" stroke="#F5A93C" stroke-width="7" stroke-linecap="round" />
+</svg>
